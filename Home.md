@@ -1,6 +1,6 @@
 # SBTCVM Mark 2
 
-https://github.com/ThomasTheSpaceFox/SBTCVM-Mark-2/blob/master/GFX/GFXLOGO.png?raw=true     
+![SBTCVM Logo](https://github.com/ThomasTheSpaceFox/SBTCVM-Mark-2/blob/master/GFX/GFXLOGO.png?raw=true)     
        
 SBTCVM Mark 2 is a Balanced Ternary Virtual Machine. Its primary goals include:    
 * Increase understanding and awareness of balanced ternary mathematics and logic.
