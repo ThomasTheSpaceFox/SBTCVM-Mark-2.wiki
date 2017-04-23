@@ -10,7 +10,9 @@ SBTCVM Mark 2 is a Balanced Ternary Virtual Machine. Its primary goals include:
 
 For more Information:      
 * [[ The FAQ |FAQ]]      
-* The DOCS directory in the repository      
-* after downloading SBTCVM you may wish to refer to the DOCS/HTML directory for HTML documentation.
+* The docs and textdocs directories in the repository      
+* also the HTML documentation can be viewed online at:        
+      https://thomasthespacefox.github.io/SBTCVM-Mark-2/index.html
+      
 * [Wikipedia: Balanced Ternary](https://en.wikipedia.org/wiki/Balanced_ternary)
 * [Wikipedia: Ternary Computer](https://en.wikipedia.org/wiki/Ternary_computer)
