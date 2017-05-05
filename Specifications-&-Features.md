@@ -3,6 +3,7 @@
 - scratch memory: 729 9-trit words on IObus.     
 - Max positive integer: 9,841
 - Max Negative Integer: -9,841
+- Max number of threads: 9
         
 4-trit alphanumeric (a-z, 0-9) Keyboard interrupt system. (with -,+, return/enter, and space)      
        
